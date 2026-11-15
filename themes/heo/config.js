@@ -27,6 +27,7 @@ const CONFIG = {
     { title: '欢迎来到 lee 的 LOFT 空间', url: 'https://ligan.cc' },
     { title: '当你停止创造，你的才能就不再重要。所以，创造。', url: 'https://ligan.cc' }
   ],
+  HEO_NOTICE_BAR_INTERVAL: 3000, // 多条通知的切换间隔，单位毫秒；非正数或无效值回退为 3000
 
   // 英雄区左右侧组件颠倒位置
   HEO_HERO_REVERSE: false,
